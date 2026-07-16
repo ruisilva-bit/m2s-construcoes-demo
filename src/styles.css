@@ -1697,10 +1697,12 @@ address {
   }
 
   .credibility article {
-    display: flex;
-    align-items: center;
-    min-height: 112px;
-    gap: 22px;
+    display: grid;
+    align-content: center;
+    justify-items: start;
+    min-height: 132px;
+    gap: 10px;
+    padding-block: 24px;
     padding-inline: 0;
     border-right: 0;
     border-left: 0;
@@ -1713,8 +1715,15 @@ address {
   }
 
   .credibility strong {
-    min-width: 125px;
-    font-size: 2rem;
+    min-width: 0;
+    max-width: 100%;
+    font-size: clamp(1.85rem, 8.2vw, 2rem);
+    white-space: normal;
+  }
+
+  .credibility span {
+    max-width: 100%;
+    font-size: 0.8rem;
   }
 
   .company-text {

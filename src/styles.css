@@ -570,10 +570,11 @@ address {
 }
 
 .credibility article {
-  display: flex;
+  display: grid;
+  align-content: center;
+  justify-items: start;
   min-height: 154px;
-  align-items: center;
-  gap: clamp(22px, 3vw, 48px);
+  gap: 14px;
   padding: 28px clamp(22px, 3vw, 48px);
   border-left: 1px solid var(--line);
 }
@@ -583,20 +584,20 @@ address {
 }
 
 .credibility strong {
-  flex-shrink: 0;
   font-family: "Barlow Condensed", sans-serif;
-  font-size: clamp(2rem, 3vw, 3.3rem);
+  font-size: clamp(2rem, 2.75vw, 3.1rem);
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .credibility span {
-  max-width: 220px;
+  max-width: 34ch;
   color: var(--muted);
-  font-size: 0.72rem;
-  line-height: 1.55;
+  font-size: 0.78rem;
+  line-height: 1.5;
 }
 
 /* Company */
@@ -1431,6 +1432,14 @@ address {
     --shell: min(100% - 56px, 1380px);
   }
 
+  .credibility article {
+    padding-inline: 22px;
+  }
+
+  .credibility strong {
+    font-size: clamp(1.65rem, 3vw, 2.1rem);
+  }
+
   .desktop-nav {
     display: none;
   }
@@ -1688,7 +1697,10 @@ address {
   }
 
   .credibility article {
+    display: flex;
+    align-items: center;
     min-height: 112px;
+    gap: 22px;
     padding-inline: 0;
     border-right: 0;
     border-left: 0;
